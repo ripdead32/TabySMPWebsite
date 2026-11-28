@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101010">
+    <meta name="description" content="Important information and resources for TabySMP.">
+    <title>Info | TabySMP</title>
+    <link rel="icon" href="../favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            padding: 40px 20px;
+            background: #101010;
+            color: #f5f5f5;
+            font-family: "DM Sans", sans-serif;
+        }
+
+        .noise {
+            position: fixed;
+            inset: 0;
+            z-index: 5;
+            pointer-events: none;
+            opacity: .035;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");
+        }
+
+        .container {
+            width: 100%;
+            max-width: 760px;
+            margin: 0 auto;
+        }
+
+        .back {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 38px;
+            padding: 10px 16px 10px 12px;
+            border: 1px solid #ffffff12;
+            border-radius: 12px;
+            background: #ffffff06;
+            color: #b5b5b5;
+            font-size: 13px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: .2s ease;
+        }
+
+        .back:hover {
+            border-color: #ffffff30;
+            background: #ffffff0d;
+            color: #fff;
+            transform: translateX(-3px);
+        }
+
+        .back-icon {
+            display: grid;
+            width: 25px;
+            height: 25px;
+            place-items: center;
+            border-radius: 8px;
+            background: #ffffff0c;
+            color: white;
+            font-size: 16px;
+        }
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 22px;
+    color: #fff;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 21px;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: -0.7px;
+}
+
+.brand img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.brand-highlight {
+    color: #aaa;
+}
+
+.back {
+    display: flex;
+    width: fit-content;
+}
+
+.brand {
+    display: flex;
+    width: fit-content;
+}
+
+        h1 {
+            margin-bottom: 10px;
+            font-family: "Space Grotesk", sans-serif;
+            font-size: clamp(34px, 7vw, 48px);
+            letter-spacing: -2px;
+        }
+
+        .subtitle {
+            margin-bottom: 35px;
+            color: #999;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .links {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+
+        .info-card {
+            display: block;
+            padding: 22px;
+            border: 1px solid #ffffff12;
+            border-radius: 16px;
+            background: #ffffff05;
+            color: white;
+            text-decoration: none;
+            transition: .2s ease;
+        }
+
+        .info-card:hover {
+            transform: translateY(-3px);
+            border-color: #ffffff35;
+            background: #ffffff0b;
+        }
+
+        .info-card h2 {
+            margin-bottom: 8px;
+            font-family: "Space Grotesk", sans-serif;
+            font-size: 17px;
+        }
+
+        .info-card p {
+            color: #999;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .arrow {
+            display: block;
+            margin-top: 18px;
+            color: #aaa;
+            font-size: 17px;
+        }
+
+        footer {
+            margin-top: 45px;
+            color: #666;
+            font-size: 12px;
+        }
+
+        @media (max-width: 520px) {
+            body {
+                padding: 25px 16px;
+            }
+
+            .links {
+                grid-template-columns: 1fr;
+            }
+
+            .info-card {
+                padding: 19px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="noise"></div>
+
+    <main class="container">
+        <a class="back" href="../">
+            <span class="back-icon">←</span>
+            <span>Back to home</span>
+        </a>
+
+        <a class="brand" href="../">
+    <img src="../noFilter.png" alt="TabySMP logo">
+    <span>Taby<span class="brand-highlight">SMP</span></span>
+</a>
+
+        <h1>Info</h1>
+        <p class="subtitle">
+            Find important information, policies and resources related to TabySMP.
+        </p>
+
+        <section class="links">
+            <a class="info-card" href="../errorcode/">
+                <h2>Error codes</h2>
+                <p>Understand server errors and what they mean.</p>
+                <span class="arrow">↗</span>
+            </a>
+
+            <a class="info-card" href="../privacy/">
+                <h2>Privacy Policy</h2>
+                <p>Learn how information is handled and used.</p>
+                <span class="arrow">↗</span>
+            </a>
+
+            <a class="info-card" href="../tos/">
+                <h2>Terms of Service</h2>
+                <p>Read the terms for using TabySMP.</p>
+                <span class="arrow">↗</span>
+            </a>
+
+            <a class="info-card" href="../license/">
+                <h2>License</h2>
+                <p>Learn about ownership and permitted use of content.</p>
+                <span class="arrow">↗</span>
+            </a>
+        </section>
+
+        <footer>
+            © 2026 TabySMP. All rights reserved.
+        </footer>
+    </main>
+</body>
+</html>
