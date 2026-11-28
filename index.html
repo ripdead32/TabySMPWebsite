@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10140f">
+  <meta name="description" content="Welcome to TabySMP — a Minecraft survival server.">
+  <title>TabySMP — Minecraft Survival</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="TabySMP home">
+      <img src="noFilter.png" alt="TabySMP logo">
+      <span>Taby<span class="green">SMP</span></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#features">Features</a>
+      <a href="#rules">Rules</a>
+    </nav>
+    <a class="nav-join" href="#join">Join server <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR NEXT SURVIVAL STORY</div>
+        <h1>Build your<br>own <span class="green">legacy.</span></h1>
+        <p class="lead">A world to explore, friends to make, and a story that’s yours to write. Welcome to TabySMP.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#join">Join TabySMP <span>→</span></a>
+          <a class="button secondary" href="#about">Explore the server</a>
+        </div>
+        <div class="server-chip"><span class="cube">▣</span><span>Server address</span><strong id="server-address">taby.ripdead.de5.net</strong><button id="copy-address" aria-label="Copy server address">Copy</button></div>
+      </div>
+      <div class="hero-art" aria-label="Minecraft-inspired block landscape illustration">
+        <div class="sun"></div>
+        <div class="mountain mountain-back"></div>
+        <div class="mountain mountain-front"></div>
+        <div class="floating-block block-one"></div>
+        <div class="floating-block block-two"></div>
+        <div class="ground">
+          <div class="grass"></div>
+          <div class="tree tree-left"><i></i><b></b></div>
+          <div class="tree tree-right"><i></i><b></b></div>
+          <div class="little-house"><div class="roof"></div><div class="house"></div><div class="door"></div><div class="window"></div></div>
+        </div>
+        <div class="art-label"><span>01 / WORLD</span><span>Survival awaits</span></div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Server highlights">
+      <div><span class="stat-icon">◇</span><strong>Survival</strong><small>Make your own path</small></div>
+      <div><span class="stat-icon">⌁</span><strong>Community</strong><small>Play together</small></div>
+      <div><span class="stat-icon">✦</span><strong>Adventure</strong><small>Explore what's out there</small></div>
+      <div><span class="stat-icon">▤</span><strong>Your world</strong><small>Build something memorable</small></div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading"><span class="eyebrow">THE SERVER</span><h2>It's more than<br><span class="green">just survival.</span></h2></div>
+      <div class="about-text"><p>Start with nothing. Gather resources, create your home, team up with others, and turn a new world into something unforgettable.</p><p>TabySMP is made for players who want the freedom to play their way and make memories along the way.</p></div>
+    </section>
+
+    <section class="feature-section" id="features">
+      <div class="section-heading centered"><span class="eyebrow">MAKE IT YOURS</span><h2>Every block has<br>a <span class="green">purpose.</span></h2></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-symbol">⌂</div><h3>Build your home</h3><p>Claim a spot, gather materials, and make a base that feels like yours.</p><span class="card-number">01</span></article>
+        <article class="feature-card"><div class="feature-symbol">⚒</div><h3>Explore & discover</h3><p>Head out into the world, find new places, and see what adventure brings.</p><span class="card-number">02</span></article>
+        <article class="feature-card"><div class="feature-symbol">♧</div><h3>Play together</h3><p>Meet other players, cooperate, trade, and create your own community.</p><span class="card-number">03</span></article>
+      </div>
+    </section>
+
+    <section class="rules-section" id="rules">
+      <div><span class="eyebrow">KEEP IT FUN</span><h2>Good worlds<br>need <span class="green">good people.</span></h2><p>Help keep TabySMP welcoming for everyone. Be respectful, play fair, and let others enjoy the game.</p></div>
+      <div class="rules-list">
+        <div><span>01</span><strong>Respect everyone</strong><small>Keep chat and interactions friendly.</small></div>
+        <div><span>02</span><strong>No cheating</strong><small>Play fair. Don't use exploits or unfair advantages.</small></div>
+        <div><span>03</span><strong>No griefing</strong><small>Don't ruin someone else's builds or experience.</small></div>
+        <div><span>04</span><strong>Use common sense</strong><small>Follow staff instructions and keep things chill.</small></div>
+      </div>
+    </section>
+
+    <section class="join-section" id="join">
+      <div class="join-decoration">TABY<span>✦</span></div>
+      <span class="eyebrow">YOUR ADVENTURE STARTS HERE</span>
+      <h2>Ready to join<br>the <span class="green">world?</span></h2>
+      <p>Copy the server address, open Minecraft, and join us.</p>
+      <div class="join-address"><span>JAVA SERVER ADDRESS</span><strong>taby.ripdead.de5.net</strong><button class="button primary" id="copy-join">Copy IP <span>↗</span></button></div>
+      <small class="join-note">Server version and availability can be announced by the server staff.</small>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">T</span><span>Taby<span class="green">SMP</span></span></a><span>Made for the blocky adventures.</span><a href="https://taby.ripdead.de5.net">taby.ripdead.de5.net ↗</a></footer>
+  <div id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
